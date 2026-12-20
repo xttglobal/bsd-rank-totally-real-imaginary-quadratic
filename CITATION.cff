@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use this source, please cite the paper and this repository."
+title: "The Birch and Swinnerton-Dyer rank conjecture for CM and modular elliptic curves over totally real and imaginary quadratic fields"
+authors:
+  - given-names: Julius
+    family-names: Chandler
+    affiliation: XTT
+    orcid: "https://orcid.org/0009-0002-4023-0380"
+repository-code: "https://github.com/xttglobal/bsd-rank-totally-real-imaginary-quadratic"
+license: Apache-2.0
+version: "1.0.0"
+date-released: 2026-12-20
+keywords:
+  - "Birch and Swinnerton-Dyer conjecture"
+  - "elliptic curves"
+  - "Mordell–Weil rank"
+  - "Artin twists"
+  - "arithmetic intersection theory"
