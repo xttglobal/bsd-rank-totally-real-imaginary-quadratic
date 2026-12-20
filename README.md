@@ -1,6 +1,6 @@
 # The Birch and Swinnerton-Dyer rank conjecture for CM and modular elliptic curves over totally real and imaginary quadratic fields
 
-Julius Chandler · 20 December 2026 · Paper (link to be added) · [TeX source](paper.tex) · [Build instructions](VERIFY.md)
+Julius Chandler · 20 December 2026 · Paper ([doi:10.5281/zenodo.25464126](https://doi.org/10.5281/zenodo.25464126)) · [TeX source](paper.tex) · [Build instructions](VERIFY.md)
 
 The proofs depend on three unrefereed OpenAI manuscripts dated 19 December 2026 ([family 386](https://github.com/openai/math/blob/25d68c071b4859f800ddbe07a3d51f37830104d2/CONTENTS.md#family-386)). They concern the Riemann hypothesis for elliptic curves, the Birch and Swinnerton-Dyer conjecture over the rationals and finiteness of Tate–Shafarevich groups over number fields.
 

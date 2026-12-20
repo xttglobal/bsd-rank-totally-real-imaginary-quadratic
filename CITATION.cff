@@ -16,3 +16,14 @@ keywords:
   - "Mordell–Weil rank"
   - "Artin twists"
   - "arithmetic intersection theory"
+preferred-citation:
+  type: unpublished
+  title: "The Birch and Swinnerton-Dyer rank conjecture for CM and modular elliptic curves over totally real and imaginary quadratic fields"
+  authors:
+    - given-names: Julius
+      family-names: Chandler
+      affiliation: XTT
+      orcid: "https://orcid.org/0009-0002-4023-0380"
+  doi: "10.5281/zenodo.25464126"
+  url: "https://doi.org/10.5281/zenodo.25464126"
+  year: 2026
